@@ -1,0 +1,9 @@
+Grader-condition test (AGENTS.md pattern), 29 Nov 2026 ~01:21 WITA
+Repo copy in /tmp/ni29-test (world-readable, mirrors grader /bot read-only);
+output dirs /tmp/grader-out1 and /tmp/grader-out2 owned by root, mode 777.
+Run 1: MAKEFUN_OUTPUT_DIR=/tmp/grader-out1 su -s /bin/sh nobody -c 'python3 -P -s main.py' -> exit 0
+Run 2: MAKEFUN_OUTPUT_DIR=/tmp/grader-out2 su -s /bin/sh nobody -c 'python3 -P -s main.py' -> exit 0
+sha256 (both runs + variants/v1, FINAL): ee106e939bb541a41bb4b520567a3513c643cc690c12d82828583df75e872812
+Size: 55532 bytes, 1024x1024 RGB, output mode 644. Byte-identical: YES.
+PNG signature + IEND verified. No Pillow import in main.py (stdlib only:
+os, struct, sys, zlib + stories.py).
